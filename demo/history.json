@@ -1,0 +1,56 @@
+[
+  {
+    "date": "2026-11-20",
+    "environment": "production",
+    "flags": {
+      "new_checkout": true,
+      "legacy_invoice": false,
+      "shipment_tracking": false
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "environment": "production",
+    "flags": {
+      "new_checkout": true,
+      "legacy_invoice": false,
+      "shipment_tracking": true
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "environment": "production",
+    "flags": {
+      "new_checkout": true,
+      "legacy_invoice": false,
+      "shipment_tracking": true
+    }
+  },
+  {
+    "date": "2026-11-20",
+    "environment": "staging",
+    "flags": {
+      "new_checkout": true,
+      "legacy_invoice": false,
+      "shipment_tracking": true
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "environment": "staging",
+    "flags": {
+      "new_checkout": true,
+      "legacy_invoice": false,
+      "shipment_tracking": true
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "environment": "staging",
+    "flags": {
+      "new_checkout": true,
+      "legacy_invoice": false,
+      "shipment_tracking": true
+    }
+  }
+]
